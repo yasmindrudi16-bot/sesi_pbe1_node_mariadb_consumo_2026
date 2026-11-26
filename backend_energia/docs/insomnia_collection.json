@@ -1,0 +1,98 @@
+{
+  "_type": "export",
+  "__export_format": 4,
+  "__export_date": "2026-11-26T12:00:00.000Z",
+  "__export_source": "chatgpt.backend_energia",
+  "resources": [
+    {
+      "_id": "wrk_energia",
+      "parentId": null,
+      "modified": 1764158400,
+      "created": 1764158400,
+      "name": "Gestão de Consumo de Energia",
+      "description": "Requisições de exemplo para a API backend_energia",
+      "scope": "collection",
+      "_type": "workspace"
+    },
+    {
+      "_id": "env_energia",
+      "parentId": "wrk_energia",
+      "modified": 1764158400,
+      "created": 1764158400,
+      "name": "Base Environment",
+      "data": {
+        "base_url": "http://localhost:3000"
+      },
+      "dataPropertyOrder": {
+        "&": [
+          "base_url"
+        ]
+      },
+      "color": null,
+      "isPrivate": false,
+      "metaSortKey": 1,
+      "_type": "environment"
+    },
+    {
+      "_id": "req_login",
+      "parentId": "wrk_energia",
+      "modified": 1764158400,
+      "created": 1764158400,
+      "url": "{{ _.base_url }}/login",
+      "name": "Login exemplo",
+      "method": "POST",
+      "body": {
+        "mimeType": "application/json",
+        "text": "{\n  \"email\": \"jacinto@email.com\",\n  \"senha\": \"senha123\"\n}"
+      },
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": 1,
+      "_type": "request"
+    },
+    {
+      "_id": "req_users",
+      "parentId": "wrk_energia",
+      "modified": 1764158400,
+      "created": 1764158400,
+      "url": "{{ _.base_url }}/usuarios",
+      "name": "Listar usuários",
+      "method": "GET",
+      "headers": [],
+      "authentication": {},
+      "metaSortKey": 2,
+      "_type": "request"
+    },
+    {
+      "_id": "req_consumos",
+      "parentId": "wrk_energia",
+      "modified": 1764158400,
+      "created": 1764158400,
+      "url": "{{ _.base_url }}/consumos",
+      "name": "Listar consumos",
+      "method": "GET",
+      "headers": [],
+      "authentication": {},
+      "metaSortKey": 3,
+      "_type": "request"
+    },
+    {
+      "_id": "req_media",
+      "parentId": "wrk_energia",
+      "modified": 1764158400,
+      "created": 1764158400,
+      "url": "{{ _.base_url }}/consumos/resumo/media",
+      "name": "Média de consumo",
+      "method": "GET",
+      "headers": [],
+      "authentication": {},
+      "metaSortKey": 4,
+      "_type": "request"
+    }
+  ]
+}
